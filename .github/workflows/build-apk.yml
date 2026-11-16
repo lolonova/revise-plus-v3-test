@@ -1,3 +1,4 @@
+# Relance propre du build de la branche de refonte (push ou lancement manuel).
 name: Build APK
 
 on:
